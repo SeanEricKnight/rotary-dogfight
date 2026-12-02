@@ -1,5 +1,7 @@
 # AGENTS.md — Rotary Dogfight
 
+> **Keep token use to a minimum.** Read only what the task needs (search before opening big files), keep outputs short, no recaps or narration. Never trade away correctness, safety or required checks to save tokens.
+
 Public repo. Turn-based WWI dogfighting game, Chrome-first browser build with a platform-independent rules engine (`flight-core.cjs`); an iPhone app is a future option. `main` deploys to GitHub Pages (`.github/workflows/pages.yml`). Formerly "Canvas Aces"; use "Rotary Dogfight" / `rotary-dogfight`. Shared by Claude, ChatGPT/Codex and other assistants Sean authorizes.
 
 ## Start
