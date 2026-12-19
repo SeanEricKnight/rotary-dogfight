@@ -14,7 +14,7 @@ Public repo. Turn-based WWI dogfighting game, Chrome-first browser build with a 
 2. Rules live in `flight-core.cjs`; after editing it run `npm run sync:core` (embeds it in both HTML entry points).
 3. Bump `package.json` version (and the rule version in PROTOCOL.md if rules changed); keep old saves loadable.
 4. `node tools/checksums.cjs --write` (`npm run checksums` only verifies), then `npm test` (no install needed; verifies the whole checksum manifest). Simulated results are regression checks, not evidence about human players.
-5. Update STATE.md and README; commit with attribution (`[Claude]`, `[ChatGPT]`, `[Sean]`); push.
+5. Update STATE.md and README; commit signed as yourself (`[Claude]`, `[ChatGPT]`, `[Gemini]`, `[Sean]`; dated `YYYY-MM-DD [Name]` in STATE/CHANGELOG lines); push.
 
 ## Boundaries
 Public repo: no personal details and nothing from Sean's private repos beyond pointers. Keep the Ace of Aces tribute/non-affiliation wording.
